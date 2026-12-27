@@ -1,5 +1,7 @@
 # Epinephrine versus Vasopressin in Adult Cardiac Arrest — Interactive Decision Algorithm
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25693034.svg)](https://doi.org/10.5281/zenodo.25693034)
+
 An interactive, referenced walkthrough of vasopressor choice in adult
 cardiac arrest: why epinephrine remains the standard agent in both
 out-of-hospital and in-hospital arrest, why vasopressin should not be
